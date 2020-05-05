@@ -1,1 +1,2 @@
-Welcome to the GitHub wiki!
+
+https://github.com/abdulmunafali8/GitHub.wiki.git
